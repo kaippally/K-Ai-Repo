@@ -7,6 +7,7 @@ Every time in a report links to that moment of the original video.
 
 | Date | Report | English | മലയാളം |
 |---|---|---|---|
+| 2026-12-13 | **പരിണാമം vs ബൈബിളിലെ സൃഷ്ടിവാദം: സൃഷ്ടിവാദം സ്റ്റേജിൽ വന്നതേയില്ല**<br>[പരിണാമമോ ബൈബിളിലെ സൃഷ്ടിവാദമോ? ഏതാണ് ശരി? / Tomy Sebastian vs James Varghese](https://www.youtube.com/watch?v=QgX7Ps--Oxw) | — | [HTML](https://kaippally.github.io/K-Ai-Repo/reports/2026-12-13-QgX7Ps--Oxw-ml-r129/) · [PDF](reports/2026-12-13-QgX7Ps--Oxw-ml-r129/report.pdf) |
 | 2026-12-02 | **Noah-ന്റെ ark-ൽ കയറ്റാൻ evolution-നെ പകുതിക്ക് മുറിച്ച reel**<br>[Video by icpfsoar](https://www.instagram.com/reel/DU3cnbtjg7V/?cnvx=MTF6aXMwbDZsMWk1aA==) | — | [HTML](https://kaippally.github.io/K-Ai-Repo/reports/2026-12-02-video-ml-r103/) · [PDF](reports/2026-12-02-video-ml-r103/report.pdf) |
 | 2026-12-02 | **Evolution-നെ ചുരുക്കി Bible-ൽ കയറ്റുന്ന icpfsoar: Noah's ark രക്ഷിക്കാൻ ഒരു microevolution നാടകം**<br>[Video by icpfsoar](https://www.instagram.com/reel/DU3cnbtjg7V/?cnvx=MTF6aXMwbDZsMWk1aA==) | — | [HTML](https://kaippally.github.io/K-Ai-Repo/reports/2026-12-02-video-ml-r100/) · [PDF](reports/2026-12-02-video-ml-r100/report.pdf) |
 | 2026-12-01 | **China-യിൽ Google ഇല്ലാത്തത് censorship കൊണ്ടാണ്, Maitreyan പറഞ്ഞ hegemony കൊണ്ടല്ല**<br>[ചൈനയിൽ എന്തുകൊണ്ട് Google ഇല്ല? / Maitreyan / A Day Together in Panchayat](https://www.youtube.com/watch?v=3Ko_tcyiDsk) | — | [HTML](https://kaippally.github.io/K-Ai-Repo/reports/2026-12-01-3Ko_tcyiDsk-ml-r89/) · [PDF](reports/2026-12-01-3Ko_tcyiDsk-ml-r89/report.pdf) |
